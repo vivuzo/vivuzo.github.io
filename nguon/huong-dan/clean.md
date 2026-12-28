@@ -95,7 +95,7 @@ Muốn trả lại: gạt tắt mục đó rồi bấm **Áp dụng**. Mục đ�
 - **Tăng tốc và riêng tư:** bấm **Bật lại … mục**.
 - **Một lần dọn:** bấm **Bật lại … mục** ở dòng "Lần dọn …" để khôi phục mục khởi động, tác vụ, cài đặt hệ thống đã tắt.
 - **Điểm khôi phục:** bấm **Tạo ngay** trước khi thay đổi nhiều. Chưa tạo được thì bật Bảo vệ hệ thống cho ổ C rồi thử lại.
-- **Cập nhật:** bật **Tự cập nhật** để nhận bản mới khi mở ứng dụng. Bấm **Cập nhật ngay**, hoặc bản mới tự cài sau khi bạn đóng ứng dụng.
+- **Cập nhật:** bật **Tự cập nhật** để nhận bản mới khi mở ứng dụng. Bấm **Cập nhật ngay**, hoặc bản mới tự cài sau khi bạn đóng ứng dụng. Chỉ bản đúng chữ ký mới được cài. Tắt **Tự cập nhật** thì bạn tự tải bản mới.
 - **Gỡ:** vào **Hoàn tác** trả lại thay đổi trước (dữ liệu hoàn tác bị xóa cùng ứng dụng). Sau đó vào **Cài đặt Windows > Ứng dụng**, gỡ **Vivuzo Clean PC**.
 
 ## Điện thoại: cài đặt

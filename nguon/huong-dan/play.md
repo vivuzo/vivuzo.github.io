@@ -9,8 +9,8 @@
 
 Tải từ trang này hoặc [trang phát hành](https://github.com/vivuzo/play/releases).
 
-- **Windows cảnh báo** vì tệp chưa ký số. Tải đúng nguồn thì bấm **Thông tin thêm > Vẫn chạy**.
-- **Đang dùng bản thử cũ trên Android:** gỡ rồi cài lại một lần. Việc gỡ làm mất danh sách phát, yêu thích và thiết lập.
+- **Windows cảnh báo** vì tệp chưa ký số. Tải đúng nguồn thì bấm **Thông tin thêm > Vẫn chạy**. Mã SHA-256 để đối chiếu ở trang phát hành.
+- **Đang dùng bản thử cũ trên Android:** gỡ rồi cài lại một lần vì khóa ký đã đổi. Việc gỡ làm mất danh sách phát, yêu thích và thiết lập.
 
 ## Bắt đầu trong ba bước
 1. **Đưa nhạc vào.** Windows: bấm **Thêm thư mục**, chọn nơi để nhạc. Android: bấm **Cho phép đọc nhạc**.
@@ -26,10 +26,9 @@ Tải từ trang này hoặc [trang phát hành](https://github.com/vivuzo/play/
 - Có 9 kiểu màn hình Đang phát và 4 màu giao diện.
 
 ## Lấy nhạc từ liên kết
-- Nhận liên kết Google Drive, MediaFire, Dropbox, MEGA, transfer.it, Telegram và liên kết trực tiếp.
+- Nhận liên kết Google Drive, MediaFire, Dropbox, MEGA, transfer.it và liên kết trực tiếp.
 - Tự giải nén, nhớ mật khẩu, tạm dừng rồi tải tiếp. Tải xong nhạc vào thư viện.
 - Bấm **Nghe** để phát ngay từ liên kết. WavPack, APE cần tải về trước.
-- Liên kết Telegram cần mã kết nối riêng. Vivuzo Play không liên kết với Telegram.
 - Một số liên kết có thể chưa tải được.
 
 Chỉ tải nhạc bạn có quyền sử dụng.

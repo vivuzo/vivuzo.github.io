@@ -13,7 +13,7 @@ Bản đang tải (1.0.45) còn mang tên cũ **Ghi Dấu**, và lưu ảnh vào
 | Vị trí | In tọa độ, địa chỉ, tính múi giờ | Ảnh ghi "Chưa xác định vị trí" |
 | Micro | Ghi tiếng khi quay | Video không có tiếng |
 
-**Cập nhật:** bấm **Tải bản mới** ở cuối mục **Cài đặt**, cài đè lên. **Đừng gỡ bản cũ**, vì sẽ mất ảnh chỉ giữ trong Album và tài liệu đã quét.
+**Cập nhật:** khi có bản mới, cuối mục **Cài đặt** hiện nút **Tải bản mới**. Tải rồi cài đè lên. **Đừng gỡ bản cũ**, vì sẽ mất ảnh chỉ giữ trong Album và tài liệu đã quét.
 
 ## Trang chủ
 ![Trang chủ](trangchu.jpg)
