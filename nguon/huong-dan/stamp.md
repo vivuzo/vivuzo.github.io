@@ -176,7 +176,7 @@ Chữ mờ và ảnh dài nằm trong **Xem tất cả**. Xoay trước, ký sau
 | **Chụp ảnh** | Âm thanh chụp | Tắt |
 | **Video** | Chất lượng | 720p |
 | **Video** | Ghi âm | Bật |
-| **Lưu ảnh** | Lưu thêm ảnh gốc không dấu | Tắt |
+| **Lưu ảnh** | Lưu thêm ảnh gốc không dấu, vẫn có vivuzo.com | Tắt |
 | **Lưu ảnh** | Chữ đầu tên tệp, thêm tên việc hoặc địa điểm | Tên ứng dụng |
 | **Về ứng dụng** | Tự gửi báo lỗi (không gửi ảnh, vị trí, tài liệu) | Tắt |
 
