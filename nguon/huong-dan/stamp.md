@@ -1,6 +1,6 @@
 Áp dụng cho Android 7 trở lên. Cảnh phố, địa chỉ và tên người trong hình là minh họa.
 
-Bản đang tải (1.0.45) còn mang tên cũ **Ghi Dấu**, và lưu ảnh vào thư mục `GhiDau`. Hướng dẫn dùng tên mới.
+Hướng dẫn dùng cho bản mới nhất. Bản 1.0.45 còn mang tên cũ **Ghi Dấu**, màu đỏ, lưu ảnh vào thư mục `GhiDau` và chưa gắn vivuzo.com lên ảnh.
 
 ## Cài đặt
 1. Tải tệp đuôi `.apk` từ trang này hoặc [trang phát hành](https://github.com/vivuzo/stamp/releases/latest). Tệp `.aab` không cài trực tiếp được.
@@ -29,7 +29,7 @@ Bản đang tải (1.0.45) còn mang tên cũ **Ghi Dấu**, và lưu ảnh vào
 
 1. Bấm **Chụp ảnh**.
 2. Đợi địa chỉ hiện trên khung ngắm. Chưa thấy thì bấm biểu tượng vị trí góc trên phải.
-3. Bấm nút đỏ. Ảnh vào Album, chụp tiếp được ngay.
+3. Bấm nút chụp. Ảnh vào Album, chụp tiếp được ngay.
 
 | Nút | Tác dụng |
 |---|---|
@@ -61,7 +61,7 @@ Chọn ở **Chụp theo mẫu** trên trang chủ, hoặc vuốt hàng nút dư
 | **Trước / Sau** | So sánh **Trước**, **Đang làm**, **Sau** |
 | **Một dòng** | Muốn dấu nhỏ |
 
-Chấm công và Trước / Sau: chạm nút đỏ góc trên trái khung ngắm để đổi trạng thái. Nhìn lại nút này trước khi chụp.
+Chấm công và Trước / Sau: chạm nút trạng thái góc trên trái khung ngắm để đổi trạng thái. Nhìn lại nút này trước khi chụp.
 
 ![Mẫu Công việc](congviec.jpg) ![Mẫu Chấm công](chamcong.jpg) ![Mẫu Trước / Sau](truocsau.jpg) ![Mẫu Một dòng](motdong.jpg)
 
@@ -82,7 +82,7 @@ Bấm **Kiểu chữ và màu** để đổi 6 font, cỡ chữ 60% đến 200%,
 ![Quay video](video.jpg)
 
 1. Bấm **Quay video**, hoặc chạm biểu tượng máy quay cạnh hàng mẫu.
-2. Bấm nút đỏ để quay, bấm lần nữa để dừng.
+2. Bấm nút chụp để quay, bấm lần nữa để dừng.
 3. Đợi hết dòng "Đang lưu video".
 
 Mỗi video tối đa 10 phút. Rời ứng dụng khi đang quay thì phần đã quay được lưu. Chọn 720p, 1080p và ghi âm trong **Cài đặt > Video**.
@@ -176,12 +176,11 @@ Chữ mờ và ảnh dài nằm trong **Xem tất cả**. Xoay trước, ký sau
 | **Chụp ảnh** | Âm thanh chụp | Tắt |
 | **Video** | Chất lượng | 720p |
 | **Video** | Ghi âm | Bật |
-| **Lưu ảnh** | Sau khi chụp: tự lưu, hỏi mỗi lần, chỉ giữ trong Album | Tự lưu |
 | **Lưu ảnh** | Lưu thêm ảnh gốc không dấu | Tắt |
 | **Lưu ảnh** | Chữ đầu tên tệp, thêm tên việc hoặc địa điểm | Tên ứng dụng |
 | **Về ứng dụng** | Tự gửi báo lỗi (không gửi ảnh, vị trí, tài liệu) | Tắt |
 
-Chọn **chỉ giữ trong Album** thì gỡ ứng dụng sẽ mất ảnh.
+Ảnh chụp luôn được lưu vào thư viện của máy. Ảnh, video có biểu tượng và tên **vivuzo.com** ở một góc. Muốn tắt: **Sửa dấu > Kiểu chữ và màu > Gắn vivuzo.com lên ảnh, video**.
 
 ## Gặp sự cố
 
@@ -191,7 +190,7 @@ Chọn **chỉ giữ trong Album** thì gỡ ứng dụng sẽ mất ảnh.
 | Có tọa độ, không có địa chỉ | Kiểm tra mạng. Bật **Tự điền địa chỉ** và **Hiện địa điểm** |
 | "Giờ máy, chưa đối chiếu" | Bật mạng hoặc định vị, đợi vài giây, chụp lại |
 | "Đồng hồ điện thoại đang sai" | Ảnh vẫn ghi giờ chuẩn. Nên chỉnh đồng hồ máy |
-| Không thấy ảnh trong thư viện | Xem **Sau khi chụp**. Mở Album, bấm **Lưu về máy** |
+| Không thấy ảnh trong thư viện | Mở Album, bấm **Lưu về máy** |
 | Video không có tiếng | Cấp quyền micro, bật ghi âm |
 | Máy chưa hỗ trợ quay video | Cập nhật Android System WebView rồi thử lại |
 | Người nhận báo không có mã | Gửi lại tệp gốc dạng tệp |
