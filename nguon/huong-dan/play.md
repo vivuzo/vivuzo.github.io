@@ -26,7 +26,7 @@ Tải từ trang này hoặc [trang phát hành](https://github.com/vivuzo/play/
 - Có 9 kiểu màn hình Đang phát và 4 màu giao diện.
 
 ## Lấy nhạc từ liên kết
-- Nhận liên kết Google Drive, MediaFire, Dropbox, MEGA, transfer.it và liên kết trực tiếp.
+- Nhận liên kết Google Drive, MediaFire, Dropbox, MEGA, transfer.it, Telegram và liên kết trực tiếp.
 - Tự giải nén, nhớ mật khẩu, tạm dừng rồi tải tiếp. Tải xong nhạc vào thư viện.
 - Bấm **Nghe** để phát ngay từ liên kết. WavPack, APE cần tải về trước.
 - Một số liên kết có thể chưa tải được.
