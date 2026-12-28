@@ -31,17 +31,29 @@ def ban_tai(a, ph):
             if f: kq.append((t['may'], (re.search(r'\d+(\.\d+)*', r['the']) or [r['the']])[0], f['link'])); break
     return kq
 
+# Khách vào trang gốc (tiếng Việt) lần đầu: đoán theo múi giờ rồi ngôn ngữ máy. Đã tự bấm chọn ngôn ngữ thì theo lựa chọn đó.
+# Windows ở Việt Nam hay báo múi giờ Asia/Bangkok nên xét thêm danh sách ngôn ngữ. Máy tìm kiếm không bị chuyển.
+NHO = "try{localStorage.setItem('vivuzo-nn','%s')}catch(e){}"
+DOAN = r"""<script>(function(){var c=%s,l,z='',n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+if(/bot|crawl|spider|facebookexternalhit/i.test(navigator.userAgent))return;
+try{l=localStorage.getItem('vivuzo-nn')}catch(e){}
+try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+if(!l){var d=String(n[0]).slice(0,2).toLowerCase();
+if(/^Asia\/(Ho_Chi_Minh|Saigon)$/.test(z))l='vi';else if(/^Asia\/(Jakarta|Pontianak|Makassar|Ujung_Pandang|Jayapura)$/.test(z))l='id';
+else if(d=='vi'||z=='Asia/Bangkok'&&/(^|,)vi/i.test(n.join()))l='vi';else l=d=='id'||d=='in'?'id':'en'}
+if(c.indexOf(l)>0)location.replace(%s+l+'/'+%s+location.search+location.hash)})()</script>"""
+
 def khung(C, nn, duoi, sau, tieu_de, mo_ta, than, anh='chia-se.jpg', cac_nn=NN):
     """duoi: đường dẫn trang trong một ngôn ngữ ('' hoặc 'play/'); sau: số cấp để về gốc vivuzo/."""
     g = '../' * sau or './'; t = C[nn]
     url = lambda n: GOC_WEB + ('' if n == 'vi' else n + '/') + duoi
-    doi = ''.join(f'<a href="{g}{"" if n == "vi" else n + "/"}{duoi}" lang="{n}" hreflang="{n}"{" aria-current=true" if n == nn else ""}>{n.upper()}<span class="an"> {C[n]["ten_nn"]}</span></a>' for n in cac_nn)
+    doi = ''.join(f'<a href="{g}{"" if n == "vi" else n + "/"}{duoi}" lang="{n}" hreflang="{n}" onclick="{NHO % n}"{" aria-current=true" if n == nn else ""}>{n.upper()}<span class="an"> {C[n]["ten_nn"]}</span></a>' for n in cac_nn)
     nha = g + ('' if nn == 'vi' else nn + '/')
     chuyen = ''.join(f'<a href="{nha}{d}/"{" aria-current=page" if duoi == d + "/" else ""}><img src="{g}anh/{d}.svg" alt="" width="24" height="24">{ten.split()[-1]}</a>' for d, ten, _, _ in APP.values())
     return f'''<!DOCTYPE html>
 <html lang="{nn}">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8">{DOAN % (json.dumps(cac_nn), json.dumps(g), json.dumps(duoi)) if nn == 'vi' else ''}
 <title>{e(tieu_de)}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{e(mo_ta)}">
