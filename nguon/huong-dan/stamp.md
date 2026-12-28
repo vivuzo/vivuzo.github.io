@@ -180,7 +180,7 @@ Chữ mờ và ảnh dài nằm trong **Xem tất cả**. Xoay trước, ký sau
 | **Lưu ảnh** | Chữ đầu tên tệp, thêm tên việc hoặc địa điểm | Tên ứng dụng |
 | **Về ứng dụng** | Tự gửi báo lỗi (không gửi ảnh, vị trí, tài liệu) | Tắt |
 
-Ảnh chụp luôn được lưu vào thư viện của máy. Ảnh, video có biểu tượng và tên **vivuzo.com** ở một góc. Muốn tắt: **Sửa dấu > Kiểu chữ và màu > Gắn vivuzo.com lên ảnh, video**.
+Ảnh chụp luôn được lưu vào thư viện của máy. Ảnh, video có biểu tượng và tên **vivuzo.com** ở góc trên bên phải.
 
 ## Gặp sự cố
 
