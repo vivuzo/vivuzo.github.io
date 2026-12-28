@@ -66,3 +66,16 @@ nav.ds a{flex:1;flex-direction:column;gap:2px;padding:4px 0;border-radius:12px}
 .hai{grid-template-columns:1fr}.hai .ve{order:-1}
 }
 @media (prefers-reduced-motion:reduce){.the li{transition:none}.the li:hover{transform:none}}
+/* Trang hướng dẫn */
+.hd{max-width:52rem;overflow-wrap:anywhere}
+.hd h1{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.hd td:first-child{min-width:6.5rem;overflow-wrap:normal}
+.hd h2{margin-top:2.2rem;scroll-margin-top:1rem}
+.hd li{margin:.35rem 0}
+.hd .muc ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.hd .muc a{display:inline-block;padding:.5rem .8rem;border:1px solid;border-radius:999px}
+.hd .bang{overflow-x:auto;margin:1rem 0}
+.hd table{border-collapse:collapse;width:100%}
+.hd th,.hd td{border:1px solid rgb(128 128 128/.35);padding:.5rem .6rem;text-align:left;vertical-align:top}
+.hd .hinh{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0}
+.hd .hinh img{width:min(15rem,46%);height:auto;border-radius:12px;border:1px solid rgb(128 128 128/.35)}
