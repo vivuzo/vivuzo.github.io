@@ -106,6 +106,47 @@ def trang_bai(C, A, ph, b):
         than = f'<section class="mo {d}"><div class="hai"><div><h1>{e(c["ten"])}</h1><p>{e(c["mo_ta"])}</p>{nut(t, A[i], ban_tai(A[i], ph))}<p class="may">{e(C["app"][i][nn]["may"])}</p></div><img class="ve" src="{g}anh/{anh}" alt="" width="1200" height="630"></div></section><div class="trong chi-tiet {d}"><section><h2>{ten}</h2><ul>' + ''.join(f'<li>{e(x)}</li>' for x in c['y']) + f'</ul></section><p><a href="{g}{goc_nn}{d}/">{t["xem"]}: {ten} →</a></p></div>'
         ghi(f'{goc_nn}bai/{b["duong"]}/index.html', khung(C, nn, f'bai/{b["duong"]}/', s, f'{c["ten"]} · {ten}', c['mo_ta'], than, anh, cac_nn))
 
+def dong_chu(s):
+    """Chữ trong một dòng: mã, in đậm, liên kết, ảnh."""
+    s = e(s)
+    s = re.sub(r'`([^`]+)`', lambda m: f'<code>{m[1]}</code>', s)
+    s = re.sub(r'!\[([^\]]*)\]\(([^)]+)\)', lambda m: f'<img src="../../anh/hd/{m[2]}" alt="{m[1]}" loading="lazy">', s)
+    s = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', lambda m: f'<a href="{m[2]}">{m[1]}</a>', s)
+    return re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', s)
+
+def markdown(vb):
+    """Đủ dùng cho nguon/huong-dan: đoạn, ## đề mục, danh sách, bảng, ảnh. Trả về (đoạn mở đầu, [(đề mục, nội dung)])."""
+    phan = [['', []]]
+    for khoi in re.split(r'\n\s*\n|\n(?=## )', vb.strip()):
+        dong = khoi.strip().split('\n')
+        if dong[0].startswith('## '):
+            phan.append([dong[0][3:], []]); dong = dong[1:]
+        ra = phan[-1][1]
+        while dong and dong[0]:
+            loai = 'ol' if re.match(r'\d+\. ', dong[0]) else 'ul' if dong[0].startswith('- ') else 'table' if dong[0].startswith('|') else 'p'
+            mau = {'ol': r'\d+\. ', 'ul': r'- ', 'table': r'\|', 'p': r'(?!\d+\. |- |\|)'}[loai]
+            n = next((i for i, d in enumerate(dong) if not re.match(mau, d)), len(dong))
+            nhom, dong = dong[:n], dong[n:]
+            if loai == 'table':
+                o = [[dong_chu(c.strip()) for c in d.strip('|').split('|')] for d in nhom]
+                hang = lambda h, the: '<tr>' + ''.join(f'<{the}>{c}</{the}>' for c in h) + '</tr>'
+                ra.append('<div class="bang"><table><thead>' + hang(o[0], 'th') + '</thead><tbody>' + ''.join(hang(h, 'td') for h in o[2:]) + '</tbody></table></div>')
+            elif loai == 'p':
+                chu = dong_chu(' '.join(nhom))
+                ra.append(f'<div class="hinh">{chu}</div>' if nhom[0].startswith('![') else f'<p>{chu}</p>')
+            else:
+                ra.append(f'<{loai}>' + ''.join(f'<li>{dong_chu(re.sub("^" + mau, "", d))}</li>' for d in nhom) + f'</{loai}>')
+    return ''.join(phan[0][1]), [(ten, ''.join(nd)) for ten, nd in phan[1:]]
+
+def trang_hd(C, d, ten):
+    mo, phan = markdown(open(f'nguon/huong-dan/{d}.md', encoding='utf-8').read())
+    t = C['vi']
+    muc = ''.join(f'<li><a href="#m{i}">{e(x)}</a></li>' for i, (x, _) in enumerate(phan, 1))
+    than = (f'<div class="trong hd {d}"><h1><img src="../../anh/{d}.svg" alt="" width="48" height="48">{e(t["huong_dan_ten"])} {ten}</h1>{mo}<nav class="muc" aria-label="{e(t["muc_luc"])}"><ul>{muc}</ul></nav>'
+            + ''.join(f'<section id="m{i}"><h2>{e(x)}</h2>{nd}</section>' for i, (x, nd) in enumerate(phan, 1))
+            + f'<p><a href="../">← {ten}</a></p></div>')
+    ghi(f'{d}/huong-dan/index.html', khung(C, 'vi', f'{d}/huong-dan/', 2, f'{t["huong_dan_ten"]} {ten}', f'{t["huong_dan_ten"]} {ten}', than, cac_nn=['vi']))
+
 def huong_dan(a, ten_muc):
     return f'<section id="huong-dan"><h2>{ten_muc}</h2>' + ''.join(f'<h3>{e(x["ten"])}</h3><ol>' + ''.join(f'<li>{e(y)}</li>' for y in x['buoc']) + '</ol>' for x in a['huong_dan']) + '</section>'
 
@@ -128,10 +169,13 @@ def main():
             ds = lambda k: f'<section class="{k}"><h2>{t[k]}</h2><ul>' + ''.join(f'<li>{e(x)}</li>' for x in c[k]) + '</ul></section>'
             cu = '' if a['ten'] == ten else f'<p class="may">{t["hien_ten"]} <strong>{e(a["ten"])}</strong>.</p>'
             iphone = f'<p class="may">{t["dang_lam"]}</p>' if 'iPhone' in a.get('dang_lam', {}) else ''
-            co_hd = nn == 'vi' and a.get('huong_dan')
-            hd = f'<p><a href="#huong-dan">{t["huong_dan"]} →</a></p>' if co_hd else ''
+            rieng = nn == 'vi' and os.path.exists(f'nguon/huong-dan/{d}.md')
+            co_hd = nn == 'vi' and not rieng and a.get('huong_dan')
+            hd = f'<p><a href="{"huong-dan/" if rieng else "#huong-dan"}">{t["huong_dan"]} →</a></p>' if rieng or co_hd else ''
             than = f'<section class="mo {d}"><div class="hai"><div><h1><img src="{g}anh/{d}.svg" alt="" width="56" height="56">{ten}</h1><p class="viec">{e(c["viec"])}</p><p>{e(c["mo_ta"])}</p>{nut(t, a, ban_tai(a, ph))}<p class="may">{e(c["may"])}</p>{iphone}{cu}{hd}</div><img class="ve" src="{g}anh/canh-{d}.svg" alt="" width="400" height="300"></div></section><div class="trong chi-tiet {d}">{day_anh(i, ten, g)}{ds("chuc_nang")}{ds("hop_voi")}{ds("luu_y")}{huong_dan(a, t["huong_dan"]) if co_hd else ""}<p><a href="{g}{goc_nn}">← {t["ve"]}</a></p></div>'
             ghi(f'{goc_nn}{d}/index.html', khung(C, nn, d + '/', s, f'{ten} · {c["viec"]}', c['mo_ta'], than))
+    for d, ten, *_ in APP.values():
+        if os.path.exists(f'nguon/huong-dan/{d}.md'): trang_hd(C, d, ten)
     bai = json.load(open('nguon/bai.json', encoding='utf-8'))
     for b in bai: trang_bai(C, A, ph, b)
     print(f'Vivuzo: {len(NN) * (1 + len(APP))} trang, {len(NN)} ngôn ngữ, {len(bai)} bài chia sẻ')
