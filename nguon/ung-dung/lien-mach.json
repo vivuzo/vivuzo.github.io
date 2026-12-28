@@ -1,0 +1,35 @@
+{
+ "id": "lien-mach",
+ "kho": "lien-mach",
+ "ten": "Vivuzo Cut",
+ "viec": "Dựng video ngay trên máy của bạn",
+ "mo_ta": "Cắt ghép, thêm chữ, hiệu ứng, chuyển cảnh. Bản Windows tự tạo được phụ đề tiếng Việt.",
+ "may": "Windows và Android 8 trở lên",
+ "dang_lam": {
+  "iPhone": "Bản này đang được xây dựng. Mời bạn ghé lại xem sau."
+ },
+ "huong_dan": [
+  {
+   "ten": "Dựng video đầu tiên",
+   "buoc": [
+    "Tạo dự án mới, đưa video và ảnh trong máy vào.",
+    "Kéo từng đoạn xuống dòng thời gian, cắt bỏ phần thừa.",
+    "Thêm chữ, nhạc và chuyển cảnh ở chỗ nối.",
+    "Trên Windows, tạo phụ đề tự động rồi đọc lại một lượt để sửa.",
+    "Bấm Xuất, chọn độ nét và nơi lưu."
+   ]
+  }
+ ],
+ "tai": [
+  {
+   "may": "Windows",
+   "the": "",
+   "tep": "\\.(exe|msi)$"
+  },
+  {
+   "may": "Android",
+   "the": "",
+   "tep": "\\.apk$"
+  }
+ ]
+}

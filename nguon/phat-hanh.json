@@ -1,0 +1,224 @@
+{
+ "clean": [
+  {
+   "ngay": "2026-12-28T08:35:53Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.3/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.3"
+  },
+  {
+   "ngay": "2026-12-28T07:05:44Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.2/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.2"
+  },
+  {
+   "ngay": "2026-12-28T03:19:11Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.1/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.1"
+  },
+  {
+   "ngay": "2026-12-28T07:57:00Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.2/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.4.2"
+  },
+  {
+   "ngay": "2026-12-28T03:19:08Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.1/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.4.1"
+  },
+  {
+   "ngay": "2026-12-26T04:42:29Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.0"
+  },
+  {
+   "ngay": "2026-12-23T01:08:13Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v1.2.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v1.2.0"
+  },
+  {
+   "ngay": "2026-12-22T10:28:12Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v1.1.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v1.1.0"
+  },
+  {
+   "ngay": "2026-12-23T01:08:10Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.0/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.4.0"
+  },
+  {
+   "ngay": "2026-12-22T10:28:10Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.3.0/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.3.0"
+  }
+ ],
+ "play": [
+  {
+   "ngay": "2026-12-28T05:23:07Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/play/releases/download/v0.2.1/TrongVeo-0.2.1-setup.exe",
+     "ten": "TrongVeo-0.2.1-setup.exe"
+    },
+    {
+     "link": "https://github.com/vivuzo/play/releases/download/v0.2.1/TrongVeo-0.2.1-SHA256.txt",
+     "ten": "TrongVeo-0.2.1-SHA256.txt"
+    },
+    {
+     "link": "https://github.com/vivuzo/play/releases/download/v0.2.1/TrongVeo-0.2.1.apk",
+     "ten": "TrongVeo-0.2.1.apk"
+    }
+   ],
+   "the": "v0.2.1"
+  }
+ ],
+ "stamp": [
+  {
+   "ngay": "2026-12-26T04:13:58Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.45/GhiDau-1.0.45.aab",
+     "ten": "GhiDau-1.0.45.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.45/GhiDau-1.0.45.apk",
+     "ten": "GhiDau-1.0.45.apk"
+    }
+   ],
+   "the": "v1.0.45"
+  },
+  {
+   "ngay": "2026-12-25T05:24:34Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.43/GhiDau-1.0.43.aab",
+     "ten": "GhiDau-1.0.43.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.43/GhiDau-1.0.43.apk",
+     "ten": "GhiDau-1.0.43.apk"
+    }
+   ],
+   "the": "v1.0.43"
+  },
+  {
+   "ngay": "2026-12-23T22:47:31Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.41/GhiDau-1.0.41.aab",
+     "ten": "GhiDau-1.0.41.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.41/GhiDau-1.0.41.apk",
+     "ten": "GhiDau-1.0.41.apk"
+    }
+   ],
+   "the": "v1.0.41"
+  },
+  {
+   "ngay": "2026-12-23T09:41:16Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.28/GhiDau-1.0.28.aab",
+     "ten": "GhiDau-1.0.28.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.28/GhiDau-1.0.28.apk",
+     "ten": "GhiDau-1.0.28.apk"
+    }
+   ],
+   "the": "v1.0.28"
+  },
+  {
+   "ngay": "2026-12-23T07:51:33Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.25/GhiDau-1.0.25.aab",
+     "ten": "GhiDau-1.0.25.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.25/GhiDau-1.0.25.apk",
+     "ten": "GhiDau-1.0.25.apk"
+    }
+   ],
+   "the": "v1.0.25"
+  },
+  {
+   "ngay": "2026-12-23T06:48:30Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.23/GhiDau-1.0.23.aab",
+     "ten": "GhiDau-1.0.23.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.23/GhiDau-1.0.23.apk",
+     "ten": "GhiDau-1.0.23.apk"
+    }
+   ],
+   "the": "v1.0.23"
+  },
+  {
+   "ngay": "2026-12-23T04:52:22Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.21/GhiDau-1.0.21.aab",
+     "ten": "GhiDau-1.0.21.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.21/GhiDau-1.0.21.apk",
+     "ten": "GhiDau-1.0.21.apk"
+    }
+   ],
+   "the": "v1.0.21"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "nhe-tenh",
+ "chu": "vivuzo",
+ "kho": "clean",
+ "ten": "Vivuzo Clean",
+ "viec": "Dọn bớt thứ thừa trên máy cũ",
+ "mo_ta": "Quét xong cho bạn xem trước từng mục. Bạn xác nhận thì ứng dụng mới xử lý.",
+ "may": "Windows 10, 11 và Android 7 trở lên",
+ "huong_dan": [
+  {
+   "ten": "Dùng trên điện thoại",
+   "buoc": [
+    "Mở ứng dụng, chọn giao diện bạn thích.",
+    "Chọn cách làm: Có hướng dẫn (ứng dụng mở đúng trang và chỉ chỗ bấm) hoặc Tự động (cần cài thêm Shizuku, miễn phí).",
+    "Xem kết quả khám máy và danh sách việc nên làm.",
+    "Đánh dấu những mục muốn xử lý, rồi bấm Làm từng bước hoặc Áp dụng.",
+    "Muốn trả lại như cũ, vào Hoàn tác."
+   ]
+  },
+  {
+   "ten": "Dùng trên máy tính",
+   "buoc": [
+    "Giải nén tệp vừa tải, mở \"Nhe Tenh PC.bat\" và bấm Có khi Windows hỏi quyền.",
+    "Bấm Quét máy. Bước này chỉ xem, không thay đổi gì.",
+    "Xem danh sách. Tệp tạm đã được đánh dấu sẵn, còn ứng dụng và mục khởi động do bạn chọn.",
+    "Bấm Dọn các mục đã tick, rồi khởi động lại máy.",
+    "Cần chỉnh thêm, mở mục Tăng tốc, chọn thiết lập cần bật rồi bấm Áp dụng."
+   ]
+  }
+ ],
+ "tai": [
+  {
+   "may": "Android",
+   "the": "^mobile-v",
+   "tep": "\\.apk$"
+  },
+  {
+   "may": "Windows",
+   "the": "^pc-v",
+   "tep": "\\.zip$"
+  }
+ ]
+}

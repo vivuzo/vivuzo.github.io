@@ -1,0 +1,51 @@
+{
+ "id": "ghi-dau",
+ "chu": "vivuzo",
+ "kho": "stamp",
+ "ten": "Vivuzo Stamp",
+ "viec": "Chụp ảnh có sẵn ngày giờ, địa điểm",
+ "mo_ta": "Chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên.",
+ "may": "Android 7 trở lên, 8 ngôn ngữ",
+ "dang_lam": {
+  "iPhone": "Bản này đang được xây dựng. Mời bạn ghé lại xem sau."
+ },
+ "huong_dan": [
+  {
+   "ten": "Chụp ảnh có dấu",
+   "buoc": [
+    "Mở Vivuzo Stamp, cho phép dùng máy ảnh và vị trí.",
+    "Ở trang chủ, bấm Chụp ảnh hoặc chọn một mẫu dấu.",
+    "Bấm Sửa dấu nếu muốn thêm tên việc, ghi chú hoặc logo.",
+    "Bấm nút đỏ. Ảnh tự vào Album, chụp tiếp được ngay.",
+    "Chụp thường xuyên thì vào Cài đặt, bật Mở thẳng camera khi vào ứng dụng."
+   ]
+  },
+  {
+   "ten": "Làm báo cáo PDF",
+   "buoc": [
+    "Ở trang chủ, bấm Báo cáo PDF.",
+    "Chạm vào ảnh theo thứ tự muốn xếp.",
+    "Thêm tên báo cáo và chú thích, rồi lưu hoặc chia sẻ."
+   ]
+  },
+  {
+   "ten": "Quét giấy tờ",
+   "buoc": [
+    "Ở trang chủ, chọn Quét tài liệu.",
+    "Chọn Hàng loạt nếu có nhiều trang, chụp lần lượt rồi bấm Xong."
+   ]
+  }
+ ],
+ "tai": [
+  {
+   "may": "Android",
+   "the": "^v",
+   "tep": "\\.apk$"
+  },
+  {
+   "may": "iPhone",
+   "the": "^v",
+   "tep": "\\.ipa$"
+  }
+ ]
+}

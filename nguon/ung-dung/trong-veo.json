@@ -1,0 +1,34 @@
+{
+ "id": "trong-veo",
+ "ten": "Vivuzo Play",
+ "viec": "Gom nhạc lossless về một chỗ",
+ "mo_ta": "Bản thử nghiệm. Nghe nhạc trên máy, ổ mạng và Drive trong một thư viện. Có lời bài hát, cân âm, radio các nước.",
+ "may": "Windows và Android 8 trở lên",
+ "dang_lam": {
+  "iPhone": "Bản này đang được xây dựng. Mời bạn ghé lại xem sau."
+ },
+ "huong_dan": [
+  {
+   "ten": "Cách dùng cơ bản",
+   "buoc": [
+    "Trên máy tính, bấm Thêm thư mục nhạc và chọn nơi đang để nhạc. Trên Android, bấm Cho phép đọc nhạc.",
+    "Muốn lấy nhạc từ liên kết, mở Tải về, dán liên kết rồi bấm Tải.",
+    "Chọn album, bấm Phát album."
+   ]
+  }
+ ],
+ "tai": [
+  {
+   "may": "Windows",
+   "the": "",
+   "tep": "\\.(exe|msi)$"
+  },
+  {
+   "may": "Android",
+   "the": "",
+   "tep": "\\.apk$"
+  }
+ ],
+ "chu": "vivuzo",
+ "kho": "play"
+}
