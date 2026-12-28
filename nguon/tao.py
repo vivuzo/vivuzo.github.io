@@ -35,7 +35,8 @@ def ban_tai(a, ph):
 # Windows ở Việt Nam hay báo múi giờ Asia/Bangkok nên xét thêm danh sách ngôn ngữ. Máy tìm kiếm không bị chuyển.
 NHO = "try{localStorage.setItem('vivuzo-nn','%s')}catch(e){}"
 DOAN = r"""<script>(function(){var c=%s,l,z='',n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
-if(/bot|crawl|spider|facebookexternalhit/i.test(navigator.userAgent))return;
+if(/(google|bing|yandex|duckduck|apple|twitter|telegram|linkedin|petal)bot|crawl|spider|facebookexternalhit/i.test(navigator.userAgent))return;
+if(document.referrer.indexOf(location.origin+'/')==0)return;
 try{l=localStorage.getItem('vivuzo-nn')}catch(e){}
 try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
 if(!l){var d=String(n[0]).slice(0,2).toLowerCase();

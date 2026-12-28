@@ -26,4 +26,9 @@ with sync_playwright() as p:
     g.click("nav.nn a[lang=vi]"); g.wait_for_timeout(500); g.goto(U); g.wait_for_timeout(500)
     if g.url.rstrip("/") != U.rstrip("/"): loi.append(f"đã chọn VI mà vẫn bị chuyển sang {g.url}")
     c.close()
+    # chặn localStorage: bấm VI vẫn phải ở lại bản VI
+    c = b.new_context(locale="en-US", timezone_id="Europe/London"); c.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new Error('chan')}})")
+    g = c.new_page(); g.goto(U); g.wait_for_url(U + "en/"); g.click("nav.nn a[lang=vi]"); g.wait_for_timeout(700)
+    if g.url != U: loi.append(f"chặn localStorage, bấm VI lại ra {g.url}")
+    c.close()
 print(f"{len(TR)} trang, {len(loi)} lỗi"); print("\n".join(loi)); sys.exit(bool(loi))
