@@ -1,6 +1,6 @@
 Áp dụng cho Android 7 trở lên. Cảnh phố, địa chỉ và tên người trong hình là minh họa.
 
-Hướng dẫn dùng cho bản mới nhất. Bản 1.0.45 còn mang tên cũ **Ghi Dấu**, màu đỏ, lưu ảnh vào thư mục `GhiDau` và chưa gắn vivuzo.com lên ảnh.
+Hướng dẫn dùng cho bản sau 1.0.59. Bản 1.0.59 trở về trước còn màu đỏ và chưa gắn vivuzo.com lên ảnh.
 
 ## Cài đặt
 1. Tải tệp đuôi `.apk` từ trang này hoặc [trang phát hành](https://github.com/vivuzo/stamp/releases/latest). Tệp `.aab` không cài trực tiếp được.
