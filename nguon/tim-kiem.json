@@ -435,6 +435,342 @@
      ]
     ]
    }
+  },
+  "quay-video-co-ngay-gio": {
+   "vi": {
+    "tim": [
+     "Cách quay video có ngày giờ, địa điểm trên Android",
+     "Quay video có ngày giờ chạy từng giây, tọa độ GPS và địa chỉ bằng Vivuzo Stamp cho Android. Miễn phí, không quảng cáo."
+    ],
+    "cach": "Cách quay video có ngày giờ",
+    "buoc": [
+     "Mở Vivuzo Stamp, bấm Quay video ở trang chủ.",
+     "Đợi địa chỉ hiện trên khung ngắm.",
+     "Bấm nút chụp để quay, bấm lần nữa để dừng.",
+     "Đợi hết dòng \"Đang lưu video\". Video nằm trong Album và thư viện của máy."
+    ],
+    "hoi": [
+     [
+      "Vì sao video không có tiếng?",
+      "Ứng dụng chưa có quyền micro hoặc bạn đang tắt ghi âm. Cấp quyền micro, rồi bật Ghi âm trong Cài đặt, mục Video."
+     ],
+     [
+      "Nên chọn 720p hay 1080p?",
+      "720p là mức mặc định, nhẹ hơn. 1080p nét hơn nhưng nặng gấp đôi và cần máy khỏe."
+     ],
+     [
+      "Gửi video qua Zalo, Messenger có mất gì không?",
+      "Video bị nén sẽ mất mã xác thực. Hãy gửi dạng tệp nếu người nhận cần kiểm chứng."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara merekam video dengan tanggal, jam, dan lokasi",
+     "Rekam video dengan jam berjalan, koordinat GPS, dan alamat memakai Vivuzo Stamp untuk Android. Gratis, tanpa iklan."
+    ],
+    "cach": "Cara merekam video dengan tanggal dan jam",
+    "buoc": [
+     "Buka Vivuzo Stamp, ketuk Rekam video di beranda.",
+     "Tunggu alamat muncul di bidikan.",
+     "Ketuk tombol rana untuk mulai, ketuk lagi untuk berhenti.",
+     "Tunggu tulisan \"Menyimpan video\" hilang. Video ada di Album dan galeri ponsel."
+    ],
+    "hoi": [
+     [
+      "Mengapa video tidak bersuara?",
+      "Izin mikrofon belum diberikan atau perekaman suara dimatikan. Beri izin mikrofon, lalu nyalakan suara di Setelan bagian Video."
+     ],
+     [
+      "Pilih 720p atau 1080p?",
+      "720p adalah pilihan bawaan dan lebih ringan. 1080p lebih tajam, tetapi ukurannya dua kali lipat dan perlu ponsel cepat."
+     ],
+     [
+      "Apa yang hilang jika video dikirim lewat aplikasi chat?",
+      "Video yang dikompres kehilangan kode autentikasi. Kirim sebagai file jika penerima perlu memeriksanya."
+     ]
+    ]
+   }
+  },
+  "them-ngay-gio-vao-anh": {
+   "vi": {
+    "tim": [
+     "Cách thêm ngày giờ vào ảnh có sẵn trên điện thoại",
+     "Thêm ngày giờ, địa điểm vào ảnh đã chụp bằng Vivuzo Stamp cho Android. Ứng dụng đọc giờ và tọa độ có sẵn trong tệp ảnh."
+    ],
+    "cach": "Cách thêm ngày giờ vào ảnh có sẵn",
+    "buoc": [
+     "Mở Vivuzo Stamp, bấm Đóng dấu ảnh có sẵn ở trang chủ.",
+     "Chọn một hoặc nhiều ảnh trong máy.",
+     "Xem lại ngày giờ trên ảnh, sửa ghi chú nếu cần.",
+     "Bấm Lưu về máy hoặc Chia sẻ."
+    ],
+    "hoi": [
+     [
+      "Có tự nhập ngày giờ khác được không?",
+      "Không. Ứng dụng chỉ dùng thông tin có trong tệp ảnh, để ảnh không bị ghi sai thời điểm."
+     ],
+     [
+      "Vì sao ảnh ghi \"Không rõ giờ chụp\"?",
+      "Tệp ảnh không còn thông tin giờ chụp. Ảnh chụp màn hình hoặc ảnh nhận qua ứng dụng nhắn tin hay gặp trường hợp này."
+     ],
+     [
+      "Ảnh loại này có mã xác thực không?",
+      "Không. Muốn ảnh có mã xác thực, bạn chụp trực tiếp bằng Vivuzo Stamp."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara menambahkan tanggal dan jam di foto yang sudah ada",
+     "Tambahkan tanggal, jam, dan lokasi pada foto lama dengan Vivuzo Stamp untuk Android. Datanya dibaca dari file foto."
+    ],
+    "cach": "Cara menambahkan tanggal ke foto yang ada",
+    "buoc": [
+     "Buka Vivuzo Stamp, ketuk Beri cap pada foto yang ada di beranda.",
+     "Pilih satu atau beberapa foto dari ponsel.",
+     "Periksa tanggal dan jam di foto, ubah catatan jika perlu.",
+     "Ketuk Simpan ke perangkat atau Bagikan."
+    ],
+    "hoi": [
+     [
+      "Bisakah memasukkan tanggal sendiri?",
+      "Tidak. Aplikasi hanya memakai data di file foto agar waktunya tidak keliru."
+     ],
+     [
+      "Mengapa muncul \"Waktu foto tidak diketahui\"?",
+      "File foto tidak lagi menyimpan jam pengambilan. Ini sering terjadi pada tangkapan layar atau foto dari aplikasi chat."
+     ],
+     [
+      "Apakah foto ini punya kode autentikasi?",
+      "Tidak. Untuk mendapatkan kode, ambil foto langsung dengan Vivuzo Stamp."
+     ]
+    ]
+   }
+  },
+  "quet-giay-to": {
+   "vi": {
+    "tim": [
+     "Cách scan giấy tờ bằng điện thoại Android thành PDF",
+     "Scan giấy tờ bằng điện thoại Android: tự tìm mép giấy, làm rõ chữ, gộp nhiều trang thành PDF. Xử lý ngay trên máy, không quảng cáo."
+    ],
+    "cach": "Cách scan giấy tờ bằng điện thoại",
+    "buoc": [
+     "Mở Vivuzo Stamp, bấm Quét tài liệu, chọn Một trang hoặc Hàng loạt.",
+     "Đưa cả tờ giấy vào khung. Khi viền đỏ bám mép giấy thì bấm nút tròn.",
+     "Kéo bốn góc nếu cần, chọn Làm rõ, Xám hoặc Đen trắng rồi bấm Xong.",
+     "Bấm Xuất tệp, đặt tên rồi chọn Lưu PDF, Chia sẻ hoặc In."
+    ],
+    "hoi": [
+     [
+      "Quét thẻ hai mặt thế nào?",
+      "Chọn Thẻ 2 mặt, chụp mặt trước, chỉnh mép, rồi chụp mặt sau. Hai mặt nằm trên cùng một trang A4."
+     ],
+     [
+      "Giấy tờ có bị tải lên mạng không?",
+      "Không. Việc quét và tạo PDF làm ngay trên điện thoại."
+     ],
+     [
+      "Ứng dụng không tìm đúng mép giấy thì sao?",
+      "Đặt giấy trên nền tối màu, đủ sáng. Vẫn chưa đúng thì kéo bốn góc bằng tay."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara scan dokumen di HP Android jadi PDF",
+     "Scan dokumen dengan HP Android: tepi kertas dicari otomatis, teks diperjelas, banyak halaman jadi satu PDF. Diproses di ponsel."
+    ],
+    "cach": "Cara scan dokumen dengan HP",
+    "buoc": [
+     "Buka Vivuzo Stamp, ketuk Pindai dokumen, pilih Satu halaman atau Banyak.",
+     "Masukkan seluruh kertas ke bingkai. Saat garis merah mengikuti tepi kertas, ketuk tombol bulat.",
+     "Geser keempat sudut jika perlu, pilih Perjelas, Abu-abu, atau Hitam putih, lalu ketuk Selesai.",
+     "Ketuk Ekspor, beri nama, lalu pilih Simpan PDF, Bagikan, atau Cetak."
+    ],
+    "hoi": [
+     [
+      "Bagaimana memindai kartu dua sisi?",
+      "Pilih Kartu 2 sisi, foto sisi depan, atur tepinya, lalu foto sisi belakang. Kedua sisi berada di satu halaman A4."
+     ],
+     [
+      "Apakah dokumen diunggah ke internet?",
+      "Tidak. Pemindaian dan pembuatan PDF dilakukan di ponsel."
+     ],
+     [
+      "Bagaimana jika tepi kertas tidak terdeteksi?",
+      "Letakkan kertas di atas alas gelap dengan cahaya cukup. Jika belum tepat, geser keempat sudut dengan jari."
+     ]
+    ]
+   }
+  },
+  "ghep-tep-pdf": {
+   "vi": {
+    "tim": [
+     "Cách ghép nhiều file PDF và ảnh thành một file",
+     "Ghép file PDF và ảnh thành một file ngay trên điện thoại Android, sắp lại trang, nén dung lượng. Không tải tệp lên mạng."
+    ],
+    "cach": "Cách ghép file PDF trên điện thoại",
+    "buoc": [
+     "Mở Vivuzo Stamp, bấm Hợp nhất tệp ở nhóm Xử lý PDF.",
+     "Chọn các tệp PDF và ảnh cần ghép.",
+     "Chạm vào trang để chuyển lên trước, ra sau, xoay hoặc xóa.",
+     "Bấm Xuất tệp, chọn chất lượng rồi bấm Lưu PDF."
+    ],
+    "hoi": [
+     [
+      "Chỉ muốn lấy vài trang thì làm thế nào?",
+      "Khi xuất tệp, mở Tùy chọn thêm và nhập số trang, ví dụ 1-3, 5."
+     ],
+     [
+      "Nén PDF có làm mờ chữ không?",
+      "Khi nén, chữ trong PDF chuyển thành ảnh nên không chọn hay sao chép được nữa. Hãy giữ lại tệp gốc."
+     ],
+     [
+      "Tệp có mật khẩu có ghép được không?",
+      "Không. Bạn cần mở khóa tệp trước khi ghép."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara menggabungkan file PDF dan foto di HP Android",
+     "Gabungkan file PDF dan foto menjadi satu file di HP Android, urutkan halaman, dan kompres ukurannya. Tanpa unggah file."
+    ],
+    "cach": "Cara menggabungkan file PDF di HP",
+    "buoc": [
+     "Buka Vivuzo Stamp, ketuk Gabung file di bagian Alat PDF.",
+     "Pilih file PDF dan foto yang akan digabung.",
+     "Ketuk halaman untuk memajukan, memundurkan, memutar, atau menghapusnya.",
+     "Ketuk Ekspor, pilih kualitas, lalu ketuk Simpan PDF."
+    ],
+    "hoi": [
+     [
+      "Bagaimana jika hanya perlu beberapa halaman?",
+      "Saat ekspor, buka Opsi lain dan isi nomor halaman, misalnya 1-3, 5."
+     ],
+     [
+      "Apakah kompres PDF membuat teks berubah?",
+      "Saat dikompres, teks PDF menjadi gambar sehingga tidak bisa dipilih atau disalin. Simpan file aslinya."
+     ],
+     [
+      "Apakah PDF berkata sandi bisa digabung?",
+      "Tidak. Buka dulu kuncinya sebelum digabung."
+     ]
+    ]
+   }
+  },
+  "ky-ten-pdf": {
+   "vi": {
+    "tim": [
+     "Cách ký tên vào file PDF trên điện thoại Android",
+     "Ký tên vào file PDF bằng ngón tay trên điện thoại Android, không cần in. Kéo chữ ký vào đúng chỗ rồi lưu bằng Vivuzo Stamp."
+    ],
+    "cach": "Cách ký tên vào file PDF",
+    "buoc": [
+     "Mở Vivuzo Stamp, bấm Ký tên ở nhóm Xử lý PDF và chọn tệp.",
+     "Chọn trang cần ký, ký vào ô trống rồi bấm Xong.",
+     "Kéo chữ ký đến chỗ cần ký, chỉnh Kích thước, bấm Đặt chữ ký.",
+     "Bấm Xuất tệp rồi chọn Lưu PDF hoặc Chia sẻ."
+    ],
+    "hoi": [
+     [
+      "Đây có phải chữ ký số không?",
+      "Không. Đây là hình chữ ký đặt lên trang. Giấy tờ yêu cầu chữ ký số thì bạn cần dùng dịch vụ chữ ký số."
+     ],
+     [
+      "Ký xong mới xoay trang được không?",
+      "Nên xoay trước, ký sau. Trang đã xoay thì phải ký lại."
+     ],
+     [
+      "Có khóa tệp sau khi ký được không?",
+      "Được. Khi xuất tệp, mở Tùy chọn thêm và đặt mật khẩu. Quên mật khẩu thì không mở lại được."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara tanda tangan di file PDF lewat HP Android",
+     "Tanda tangani file PDF dengan jari di HP Android tanpa mencetak. Seret tanda tangan ke tempatnya, lalu simpan dengan Vivuzo Stamp."
+    ],
+    "cach": "Cara tanda tangan di file PDF",
+    "buoc": [
+     "Buka Vivuzo Stamp, ketuk Tanda tangan di bagian Alat PDF, lalu pilih file.",
+     "Pilih halaman, tanda tangan di kotak, lalu ketuk Selesai.",
+     "Seret tanda tangan ke posisinya, atur Ukuran, lalu ketuk Tempatkan.",
+     "Ketuk Ekspor, lalu pilih Simpan PDF atau Bagikan."
+    ],
+    "hoi": [
+     [
+      "Apakah ini tanda tangan digital?",
+      "Bukan. Ini gambar tanda tangan di atas halaman. Dokumen yang mewajibkan tanda tangan digital perlu layanan khusus."
+     ],
+     [
+      "Bisakah halaman diputar setelah ditandatangani?",
+      "Sebaiknya putar dulu, baru tanda tangan. Jika halaman diputar, tanda tangani lagi."
+     ],
+     [
+      "Bisakah file dikunci setelah ditandatangani?",
+      "Bisa. Saat ekspor, buka Opsi lain dan isi kata sandi. Jika lupa, file tidak bisa dibuka."
+     ]
+    ]
+   }
+  },
+  "trich-chu-tu-anh": {
+   "vi": {
+    "tim": [
+     "Cách lấy chữ từ ảnh sang Word trên điện thoại",
+     "Lấy chữ từ ảnh hoặc giấy tờ, sao chép hay lưu thành Word trên điện thoại Android bằng Vivuzo Stamp. Hỗ trợ tiếng Việt."
+    ],
+    "cach": "Cách lấy chữ từ ảnh",
+    "buoc": [
+     "Mở Vivuzo Stamp, bấm Trích văn bản ở nhóm Quét.",
+     "Chụp tờ giấy hoặc chọn ảnh có sẵn.",
+     "Chọn ngôn ngữ của văn bản rồi bấm Đọc chữ.",
+     "Bấm Sao chép hoặc Lưu Word."
+    ],
+    "hoi": [
+     [
+      "Kết quả có đúng hoàn toàn không?",
+      "Chưa chắc. Bạn nên kiểm tra lại số và tên riêng trước khi dùng."
+     ],
+     [
+      "Làm sao để đọc chính xác hơn?",
+      "Chụp thẳng, đủ sáng, chữ rõ nét và chọn đúng ngôn ngữ của văn bản."
+     ],
+     [
+      "Có lấy chữ từ PDF được không?",
+      "Được. Mở PDF bằng một công cụ ở nhóm Xử lý PDF, bấm Xuất tệp, mở Tùy chọn thêm rồi chọn Trích văn bản."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara mengambil teks dari foto ke Word di HP Android",
+     "Ambil teks dari foto atau dokumen, lalu salin atau simpan ke Word di HP Android dengan Vivuzo Stamp. Mendukung bahasa Indonesia."
+    ],
+    "cach": "Cara mengambil teks dari foto",
+    "buoc": [
+     "Buka Vivuzo Stamp, ketuk Ekstrak teks di bagian Pindai.",
+     "Foto kertasnya atau pilih foto yang ada.",
+     "Pilih bahasa teks, lalu ketuk Baca teks.",
+     "Ketuk Salin atau Simpan Word."
+    ],
+    "hoi": [
+     [
+      "Apakah hasilnya selalu tepat?",
+      "Belum tentu. Periksa angka dan nama sebelum dipakai."
+     ],
+     [
+      "Bagaimana agar hasilnya lebih akurat?",
+      "Foto tegak lurus dengan cahaya cukup dan teks yang tajam, lalu pilih bahasa yang sesuai."
+     ],
+     [
+      "Bisakah mengambil teks dari PDF?",
+      "Bisa. Buka PDF dengan alat di bagian Alat PDF, ketuk Ekspor, buka Opsi lain, lalu pilih Ekstrak teks."
+     ]
+    ]
+   }
   }
  }
 }

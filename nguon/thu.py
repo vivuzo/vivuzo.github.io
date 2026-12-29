@@ -25,7 +25,7 @@ for t in TR:
         if not re.match(r"https?:|mailto:|#", h) and not (G / t / h.split("#")[0] / "index.html").resolve().is_file(): loi.append(f"{k}: liên kết hỏng {h}")
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
-    for w in (360, 1280, 1920):
+    for w in [int(x) for x in sys.argv[1:]] or (360, 1280, 1920):  # thêm số để chỉ thử một khổ, ví dụ thu.py 360
         for nen in ("light", "dark"):
             c = b.new_context(viewport={"width": w, "height": 800}, color_scheme=nen, locale="vi-VN", timezone_id="Asia/Ho_Chi_Minh"); c.route(lambda u: not u.startswith(U), lambda r: r.abort())
             for t in TR:
