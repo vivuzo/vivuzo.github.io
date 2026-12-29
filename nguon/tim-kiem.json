@@ -70,16 +70,16 @@
   },
   "clean": {
    "vi": [
-    "Vivuzo Clean: dọn rác, tắt ứng dụng thừa trên máy cũ",
-    "Dọn tệp tạm, bộ nhớ đệm, tắt ứng dụng cài sẵn không dùng trên Windows 10, 11 và Android. Xem trước từng mục rồi mới xử lý."
+    "Vivuzo Clean: dọn rác, bớt ứng dụng thừa trên máy cũ",
+    "Dọn tệp tạm, gỡ ứng dụng thừa trên Windows 10, 11; tắt ứng dụng cài sẵn không dùng trên Android. Xem danh sách rồi mới chọn mục cần dọn."
    ],
    "en": [
     "Vivuzo Clean: clean up older Android phones and PCs",
-    "Clear temporary files and caches and turn off unused preinstalled apps on Windows 10, 11 and Android. You review every item first."
+    "Clear temporary files and remove unused apps on Windows 10 and 11; turn off unused preinstalled apps on Android. Review the list, then choose."
    ],
    "id": [
     "Vivuzo Clean: bersihkan HP Android dan PC lama",
-    "Bersihkan berkas sementara dan tembolok, matikan aplikasi bawaan yang tak dipakai di Windows 10, 11, dan Android. Periksa dulu tiap butir."
+    "Bersihkan berkas sementara dan copot aplikasi tak terpakai di Windows 10, 11; matikan aplikasi bawaan di Android. Periksa daftar, lalu pilih."
    ]
   }
  },
@@ -128,7 +128,7 @@
    },
    "id": {
     "tim": [
-     "Cara membuat foto ada tanggal, jam, dan lokasi di Android",
+     "Cara membuat foto dengan tanggal, jam, dan lokasi di Android",
      "Ambil foto dengan tanggal, jam, koordinat GPS, dan alamat memakai Vivuzo Stamp untuk Android. Gratis, tanpa iklan, tanpa akun."
     ],
     "cach": "Cara mengambil foto dengan tanggal, jam, dan lokasi",
@@ -234,7 +234,7 @@
      ],
      [
       "Nên xếp mấy ảnh trên một trang báo cáo?",
-      "Chọn 2 ảnh mỗi trang để ảnh trước và sau nằm trên cùng một trang."
+      "Chỉ có ảnh Trước và Sau thì chọn 2 ảnh mỗi trang. Có thêm ảnh Đang làm thì chọn 4 để cả ba nằm cùng một trang."
      ]
     ]
    },
@@ -261,7 +261,7 @@
      ],
      [
       "Berapa foto per halaman yang cocok?",
-      "Pilih 2 foto per halaman agar foto sebelum dan sesudah berada di halaman yang sama."
+      "Pilih 2 jika hanya ada foto Sebelum dan Sesudah. Jika ada foto Berlangsung, pilih 4 agar ketiganya berada di satu halaman."
      ]
     ]
    }
@@ -291,7 +291,7 @@
      ],
      [
       "Tệp PDF nặng quá thì làm gì?",
-      "Dùng Nén PDF trong nhóm Xử lý PDF. Chữ trong tệp nén sẽ thành ảnh."
+      "Dùng Nén PDF trong nhóm Xử lý PDF. Tệp nén không còn mã xác thực, nên hãy giữ lại tệp gốc để kiểm chứng."
      ]
     ]
    },
@@ -319,7 +319,7 @@
      ],
      [
       "Bagaimana jika file PDF terlalu besar?",
-      "Pakai Kompres PDF di beranda. Teks di file hasil kompres akan menjadi gambar."
+      "Pakai Kompres PDF di beranda. File hasil kompres tidak lagi memiliki kode autentikasi, jadi simpan file aslinya untuk verifikasi."
      ]
     ]
    }
@@ -340,7 +340,7 @@
     "hoi": [
      [
       "Nhân viên có chỉnh được giờ trên ảnh không?",
-      "Không. Giờ lấy từ máy chủ giờ hoặc vệ tinh. Khi chưa đối chiếu được, ảnh ghi rõ \"Giờ máy, chưa đối chiếu\"."
+      "Không sửa được trong ứng dụng. Giờ lấy từ máy chủ giờ hoặc vệ tinh. Ảnh ghi \"Giờ máy, chưa đối chiếu\" là đang theo đồng hồ điện thoại, bạn nên kiểm tra lại."
      ],
      [
       "Dùng ứng dụng giả vị trí thì sao?",
@@ -367,7 +367,7 @@
     "hoi": [
      [
       "Apakah karyawan bisa mengubah jam di foto?",
-      "Tidak. Jam berasal dari server waktu atau satelit. Jika belum bisa dicek, foto menampilkan \"Jam ponsel, belum dicek\"."
+      "Tidak bisa diubah di aplikasi. Jam berasal dari server waktu atau satelit. Jika foto menampilkan \"Jam ponsel, belum dicek\", jam mengikuti ponsel dan perlu diperiksa lagi."
      ],
      [
       "Bagaimana dengan aplikasi lokasi palsu?",
@@ -431,7 +431,7 @@
      ],
      [
       "Apakah kode ini pengganti bukti hukum?",
-      "Bukan. Kode membantu mengetahui apakah file diubah setelah disimpan, dan tidak bisa mendeteksi foto ulang dari layar."
+      "Bukan. Kode membantu mengetahui apakah file diubah setelah disimpan, dan tidak bisa mendeteksi foto yang dipotret ulang dari layar."
      ]
     ]
    }
