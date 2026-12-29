@@ -452,7 +452,7 @@
     "hoi": [
      [
       "Vì sao video không có tiếng?",
-      "Ứng dụng chưa có quyền micro hoặc bạn đang tắt ghi âm. Cấp quyền micro, rồi bật Ghi âm trong Cài đặt, mục Video."
+      "Ứng dụng chưa có quyền micro hoặc bạn đang tắt ghi âm. Cấp quyền micro, rồi bật Ghi âm thanh khi quay trong Cài đặt, mục Video."
      ],
      [
       "Nên chọn 720p hay 1080p?",
@@ -479,7 +479,7 @@
     "hoi": [
      [
       "Mengapa video tidak bersuara?",
-      "Izin mikrofon belum diberikan atau perekaman suara dimatikan. Beri izin mikrofon, lalu nyalakan suara di Setelan bagian Video."
+      "Izin mikrofon belum diberikan atau perekaman suara dimatikan. Beri izin mikrofon, lalu nyalakan Rekam suara saat merekam video di Setelan bagian Video."
      ],
      [
       "Pilih 720p atau 1080p?",
@@ -496,14 +496,14 @@
    "vi": {
     "tim": [
      "Cách thêm ngày giờ vào ảnh có sẵn trên điện thoại",
-     "Thêm ngày giờ, địa điểm vào ảnh đã chụp bằng Vivuzo Stamp cho Android. Ứng dụng đọc giờ và tọa độ có sẵn trong tệp ảnh."
+     "Thêm ngày giờ vào ảnh đã chụp bằng Vivuzo Stamp cho Android. Ứng dụng đọc giờ chụp có sẵn trong tệp ảnh, không cần nhập tay."
     ],
     "cach": "Cách thêm ngày giờ vào ảnh có sẵn",
     "buoc": [
      "Mở Vivuzo Stamp, bấm Đóng dấu ảnh có sẵn ở trang chủ.",
      "Chọn một hoặc nhiều ảnh trong máy.",
-     "Xem lại ngày giờ trên ảnh, sửa ghi chú nếu cần.",
-     "Bấm Lưu về máy hoặc Chia sẻ."
+     "Xem lại ngày giờ trên ảnh. Nếu chỉ chọn một ảnh, bạn sửa được ghi chú.",
+     "Ảnh tự lưu vào Album và thư viện của máy. Bấm Chia sẻ nếu muốn gửi đi."
     ],
     "hoi": [
      [
@@ -523,14 +523,14 @@
    "id": {
     "tim": [
      "Cara menambahkan tanggal dan jam di foto yang sudah ada",
-     "Tambahkan tanggal, jam, dan lokasi pada foto lama dengan Vivuzo Stamp untuk Android. Datanya dibaca dari file foto."
+     "Tambahkan tanggal dan jam pada foto lama dengan Vivuzo Stamp untuk Android. Jam pengambilan dibaca dari file foto, tanpa mengetik."
     ],
     "cach": "Cara menambahkan tanggal ke foto yang ada",
     "buoc": [
      "Buka Vivuzo Stamp, ketuk Beri cap pada foto yang ada di beranda.",
      "Pilih satu atau beberapa foto dari ponsel.",
-     "Periksa tanggal dan jam di foto, ubah catatan jika perlu.",
-     "Ketuk Simpan ke perangkat atau Bagikan."
+     "Periksa tanggal dan jam di foto. Jika hanya memilih satu foto, catatannya bisa diubah.",
+     "Foto otomatis tersimpan di Album dan galeri ponsel. Ketuk Bagikan jika ingin mengirimnya."
     ],
     "hoi": [
      [
@@ -558,8 +558,8 @@
     "buoc": [
      "Mở Vivuzo Stamp, bấm Quét tài liệu, chọn Một trang hoặc Hàng loạt.",
      "Đưa cả tờ giấy vào khung. Khi viền đỏ bám mép giấy thì bấm nút tròn.",
-     "Kéo bốn góc nếu cần, chọn Làm rõ, Xám hoặc Đen trắng rồi bấm Xong.",
-     "Bấm Xuất tệp, đặt tên rồi chọn Lưu PDF, Chia sẻ hoặc In."
+     "Một trang: kéo bốn góc nếu cần, chọn Làm rõ, Xám hoặc Đen trắng rồi bấm Xong. Hàng loạt: chụp hết các trang rồi bấm Xong.",
+     "Ở bảng Xuất tệp (quét hàng loạt thì bấm Xuất tệp để mở), đặt tên rồi chọn Lưu PDF, Chia sẻ hoặc In."
     ],
     "hoi": [
      [
@@ -585,8 +585,8 @@
     "buoc": [
      "Buka Vivuzo Stamp, ketuk Pindai dokumen, pilih Satu halaman atau Banyak.",
      "Masukkan seluruh kertas ke bingkai. Saat garis merah mengikuti tepi kertas, ketuk tombol bulat.",
-     "Geser keempat sudut jika perlu, pilih Perjelas, Abu-abu, atau Hitam putih, lalu ketuk Selesai.",
-     "Ketuk Ekspor, beri nama, lalu pilih Simpan PDF, Bagikan, atau Cetak."
+     "Satu halaman: geser keempat sudut jika perlu, pilih Perjelas, Abu-abu, atau Hitam putih, lalu ketuk Selesai. Banyak: foto semua halaman, lalu ketuk Selesai.",
+     "Di layar Ekspor (untuk Banyak, ketuk Ekspor dulu), beri nama, lalu pilih Simpan PDF, Bagikan, atau Cetak."
     ],
     "hoi": [
      [
@@ -669,7 +669,7 @@
     "cach": "Cách ký tên vào file PDF",
     "buoc": [
      "Mở Vivuzo Stamp, bấm Ký tên ở nhóm Xử lý PDF và chọn tệp.",
-     "Chọn trang cần ký, ký vào ô trống rồi bấm Xong.",
+     "Chạm trang cần ký, bấm Ký tên. Lần đầu thì ký vào ô trống rồi bấm Xong.",
      "Kéo chữ ký đến chỗ cần ký, chỉnh Kích thước, bấm Đặt chữ ký.",
      "Bấm Xuất tệp rồi chọn Lưu PDF hoặc Chia sẻ."
     ],
@@ -696,7 +696,7 @@
     "cach": "Cara tanda tangan di file PDF",
     "buoc": [
      "Buka Vivuzo Stamp, ketuk Tanda tangan di bagian Alat PDF, lalu pilih file.",
-     "Pilih halaman, tanda tangan di kotak, lalu ketuk Selesai.",
+     "Ketuk halaman, lalu ketuk Tanda tangan. Saat pertama kali, tanda tangan di kotak lalu ketuk Selesai.",
      "Seret tanda tangan ke posisinya, atur Ukuran, lalu ketuk Tempatkan.",
      "Ketuk Ekspor, lalu pilih Simpan PDF atau Bagikan."
     ],
@@ -725,7 +725,7 @@
     "cach": "Cách lấy chữ từ ảnh",
     "buoc": [
      "Mở Vivuzo Stamp, bấm Trích văn bản ở nhóm Quét.",
-     "Chụp tờ giấy hoặc chọn ảnh có sẵn.",
+     "Chụp tờ giấy hoặc chọn ảnh có sẵn, chỉnh bốn góc nếu cần rồi bấm Xong.",
      "Chọn ngôn ngữ của văn bản rồi bấm Đọc chữ.",
      "Bấm Sao chép hoặc Lưu Word."
     ],
@@ -740,7 +740,7 @@
      ],
      [
       "Có lấy chữ từ PDF được không?",
-      "Được. Mở PDF bằng một công cụ ở nhóm Xử lý PDF, bấm Xuất tệp, mở Tùy chọn thêm rồi chọn Trích văn bản."
+      "Được. Bấm Hợp nhất tệp, chọn PDF, bấm Xuất tệp, mở Tùy chọn thêm rồi chọn Trích văn bản."
      ]
     ]
    },
@@ -752,7 +752,7 @@
     "cach": "Cara mengambil teks dari foto",
     "buoc": [
      "Buka Vivuzo Stamp, ketuk Ekstrak teks di bagian Pindai.",
-     "Foto kertasnya atau pilih foto yang ada.",
+     "Foto kertasnya atau pilih foto yang ada, atur keempat sudut jika perlu, lalu ketuk Selesai.",
      "Pilih bahasa teks, lalu ketuk Baca teks.",
      "Ketuk Salin atau Simpan Word."
     ],
@@ -767,7 +767,7 @@
      ],
      [
       "Bisakah mengambil teks dari PDF?",
-      "Bisa. Buka PDF dengan alat di bagian Alat PDF, ketuk Ekspor, buka Opsi lain, lalu pilih Ekstrak teks."
+      "Bisa. Ketuk Gabung file, pilih PDF, ketuk Ekspor, buka Opsi lain, lalu pilih Ekstrak teks."
      ]
     ]
    }
