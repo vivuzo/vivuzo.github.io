@@ -1,5 +1,5 @@
-"""Mở mọi trang ở khổ điện thoại và máy tính, nền sáng và tối: không lỗi JavaScript, không tràn ngang, không thiếu tệp, không còn tên cũ."""
-import functools, http.server, pathlib, re, sys, threading
+"""Mở mọi trang ở khổ điện thoại và máy tính, nền sáng và tối: không lỗi JavaScript, không tràn ngang, không thiếu tệp, không còn tên cũ, đủ thẻ tìm kiếm và sơ đồ trang."""
+import functools, html, http.server, json, pathlib, re, sys, threading
 from playwright.sync_api import sync_playwright
 G = pathlib.Path(__file__).resolve().parent.parent
 class H(http.server.SimpleHTTPRequestHandler):
@@ -8,6 +8,21 @@ s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, direc
 U = f"http://127.0.0.1:{s.server_port}/"; loi = []; TR = sorted(x.parent.relative_to(G).as_posix().replace(".", "", x.parent == G) + ("/" if x.parent != G else "") for x in G.glob("**/index.html"))
 for t in TR:
     if re.search(r"dangngocson|sondn3105|Ngọc Sơn", (G / t / "index.html").read_text(encoding="utf-8"), re.I): loi.append(f"{t or '/'}: còn tên cũ")
+# thẻ tìm kiếm, sơ đồ trang, liên kết trong web
+SD = re.findall(r"<loc>https://vivuzo\.com/([^<]*)</loc>", (G / "sitemap.xml").read_text(encoding="utf-8")); ten_da_co = {}
+if sorted(SD) != TR: loi.append(f"sitemap.xml lệch với các trang: {sorted(set(SD) ^ set(TR))}")
+if "Sitemap: https://vivuzo.com/sitemap.xml" not in (G / "robots.txt").read_text(): loi.append("robots.txt thiếu sơ đồ trang")
+for t in TR:
+    x = (G / t / "index.html").read_text(encoding="utf-8"); k = t or "/"
+    td, mt = [html.unescape(re.search(m, x)[1]) for m in (r"<title>([^<]*)</title>", r'<meta name="description" content="([^"]*)"')]
+    if len(td) > 65: loi.append(f"{k}: tiêu đề dài {len(td)} chữ")
+    if not 50 <= len(mt) <= 160: loi.append(f"{k}: mô tả dài {len(mt)} chữ")
+    if td in ten_da_co: loi.append(f"{k}: trùng tiêu đề với {ten_da_co[td]}")
+    ten_da_co[td] = k
+    if f'<link rel="canonical" href="https://vivuzo.com/{t}">' not in x: loi.append(f"{k}: sai địa chỉ gốc")
+    json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', x)[1])
+    for h in re.findall(r'<a [^>]*href="([^"]*)"', x):
+        if not re.match(r"https?:|mailto:|#", h) and not (G / t / h.split("#")[0] / "index.html").resolve().is_file(): loi.append(f"{k}: liên kết hỏng {h}")
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
     for w in (360, 1280, 1920):

@@ -1,0 +1,440 @@
+{
+ "chu": {
+  "vi": {
+   "hoi_dap": "Câu hỏi thường gặp",
+   "theo_viec": "Hướng dẫn theo từng việc",
+   "trang_chu": [
+    "Vivuzo: nghe nhạc, dựng video, chụp ảnh có ngày giờ, dọn máy",
+    "Bốn ứng dụng nhỏ cho Android và Windows: nghe nhạc lossless, dựng video, chụp ảnh có ngày giờ và địa điểm, dọn máy cũ."
+   ]
+  },
+  "en": {
+   "hoi_dap": "Common questions",
+   "theo_viec": "How-to guides",
+   "trang_chu": [
+    "Vivuzo: music player, video editor, timestamp camera, cleaner",
+    "Four small apps for Android and Windows: lossless music player, video editor, timestamp camera with location, and device cleaner."
+   ]
+  },
+  "id": {
+   "hoi_dap": "Pertanyaan umum",
+   "theo_viec": "Panduan per kebutuhan",
+   "trang_chu": [
+    "Vivuzo: pemutar musik, edit video, kamera timestamp, pembersih",
+    "Empat aplikasi kecil untuk Android dan Windows: pemutar musik lossless, edit video, foto dengan tanggal dan lokasi, pembersih perangkat."
+   ]
+  }
+ },
+ "trang": {
+  "stamp": {
+   "vi": [
+    "Vivuzo Stamp: app chụp ảnh có ngày giờ, địa điểm GPS",
+    "Camera cho Android in ngày giờ, tọa độ GPS, địa chỉ lên ảnh và video. Có báo cáo ảnh PDF, quét giấy tờ, ký tên."
+   ],
+   "en": [
+    "Vivuzo Stamp: timestamp camera with GPS for Android",
+    "Camera for Android that stamps date, time, GPS coordinates and address on photos and video. PDF photo reports, document scanning and signing."
+   ],
+   "id": [
+    "Vivuzo Stamp: kamera timestamp, foto tanggal dan lokasi",
+    "Kamera Android yang mencetak tanggal, jam, koordinat GPS, dan alamat pada foto dan video. Ada laporan foto PDF dan pindai dokumen."
+   ]
+  },
+  "play": {
+   "vi": [
+    "Vivuzo Play: nghe nhạc lossless trên Windows, Android",
+    "Trình nghe nhạc FLAC, ALAC, WAV, MP3 trên máy, NAS và Google Drive. Có lời chạy theo nhạc, cân âm 10 dải, radio các nước."
+   ],
+   "en": [
+    "Vivuzo Play: lossless music player for Windows and Android",
+    "Play FLAC, ALAC, WAV and MP3 from your device, NAS and Google Drive. Synced lyrics, 10-band equalizer and radio by country."
+   ],
+   "id": [
+    "Vivuzo Play: pemutar musik lossless Windows dan Android",
+    "Putar FLAC, ALAC, WAV, dan MP3 dari perangkat, NAS, dan Google Drive. Ada lirik berjalan, equalizer 10 pita, dan radio per negara."
+   ]
+  },
+  "cut": {
+   "vi": [
+    "Vivuzo Cut: cắt ghép, dựng video trên Windows, Android",
+    "Dựng video nhiều lớp, thêm chữ, hiệu ứng, chuyển cảnh, tách phông xanh, xuất tới 4K. Bản Windows tự tạo phụ đề tiếng Việt."
+   ],
+   "en": [
+    "Vivuzo Cut: video editor for Windows and Android",
+    "Multi-layer video editing with text, effects, transitions, green screen and export up to 4K. Automatic subtitles on Windows."
+   ],
+   "id": [
+    "Vivuzo Cut: aplikasi edit video Windows dan Android",
+    "Edit video banyak lapisan dengan teks, efek, transisi, layar hijau, dan ekspor hingga 4K. Takarir otomatis di Windows."
+   ]
+  },
+  "clean": {
+   "vi": [
+    "Vivuzo Clean: dọn rác, tắt ứng dụng thừa trên máy cũ",
+    "Dọn tệp tạm, bộ nhớ đệm, tắt ứng dụng cài sẵn không dùng trên Windows 10, 11 và Android. Xem trước từng mục rồi mới xử lý."
+   ],
+   "en": [
+    "Vivuzo Clean: clean up older Android phones and PCs",
+    "Clear temporary files and caches and turn off unused preinstalled apps on Windows 10, 11 and Android. You review every item first."
+   ],
+   "id": [
+    "Vivuzo Clean: bersihkan HP Android dan PC lama",
+    "Bersihkan berkas sementara dan tembolok, matikan aplikasi bawaan yang tak dipakai di Windows 10, 11, dan Android. Periksa dulu tiap butir."
+   ]
+  }
+ },
+ "huong_dan": {
+  "stamp": [
+   "Hướng dẫn dùng Vivuzo Stamp: chụp, quét, báo cáo PDF",
+   "Hướng dẫn từng bước: chụp ảnh có ngày giờ, chọn mẫu dấu, quay video, làm báo cáo PDF, kiểm chứng ảnh, quét giấy tờ, xử lý sự cố."
+  ],
+  "play": [
+   "Hướng dẫn dùng Vivuzo Play: cài đặt, nghe nhạc",
+   "Hướng dẫn cài Vivuzo Play trên Windows, Android, đưa nhạc vào thư viện, tải từ liên kết và nghe nhạc."
+  ],
+  "clean": [
+   "Hướng dẫn dùng Vivuzo Clean: dọn máy an toàn",
+   "Hướng dẫn cài đặt và dùng Vivuzo Clean để dọn máy, xem kỹ từng mục trước khi xử lý."
+  ]
+ },
+ "bai": {
+  "chup-anh-co-ngay-gio": {
+   "vi": {
+    "tim": [
+     "Cách chụp ảnh có ngày giờ, địa điểm trên Android",
+     "Chụp ảnh có sẵn ngày giờ, tọa độ GPS và địa chỉ bằng Vivuzo Stamp cho Android. Miễn phí, không quảng cáo, không cần tài khoản."
+    ],
+    "cach": "Cách chụp ảnh có ngày giờ, địa điểm",
+    "buoc": [
+     "Tải tệp .apk ở trang này, mở tệp và cho phép cài đặt.",
+     "Mở Vivuzo Stamp, cho phép dùng Máy ảnh và Vị trí.",
+     "Bấm Chụp ảnh, đợi địa chỉ hiện trên khung ngắm.",
+     "Bấm nút chụp. Ảnh có dấu nằm trong Album và thư viện của máy."
+    ],
+    "hoi": [
+     [
+      "Có sửa được giờ trên ảnh không?",
+      "Không. Ngày giờ, tọa độ và địa chỉ do ứng dụng tự ghi. Bạn chỉ ẩn được địa chỉ hoặc tọa độ khi cần riêng tư."
+     ],
+     [
+      "Ảnh đã chụp từ trước có thêm ngày giờ được không?",
+      "Được. Bấm Đóng dấu ảnh có sẵn rồi chọn ảnh. Giờ và tọa độ lấy từ tệp ảnh nếu có, và ảnh luôn ghi rõ giờ, vị trí chưa xác thực."
+     ],
+     [
+      "Ảnh ghi \"Chưa xác định vị trí\" thì làm gì?",
+      "Bật định vị, cấp quyền vị trí, ra chỗ thoáng rồi bấm biểu tượng vị trí để lấy lại."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara membuat foto ada tanggal, jam, dan lokasi di Android",
+     "Ambil foto dengan tanggal, jam, koordinat GPS, dan alamat memakai Vivuzo Stamp untuk Android. Gratis, tanpa iklan, tanpa akun."
+    ],
+    "cach": "Cara mengambil foto dengan tanggal, jam, dan lokasi",
+    "buoc": [
+     "Unduh file .apk di halaman ini, buka filenya, lalu izinkan pemasangan.",
+     "Buka Vivuzo Stamp, izinkan Kamera dan Lokasi.",
+     "Ketuk Ambil foto, tunggu alamat muncul di bidikan.",
+     "Ketuk tombol rana. Foto bercap masuk ke Album dan galeri ponsel."
+    ],
+    "hoi": [
+     [
+      "Apakah jam di foto bisa diubah?",
+      "Tidak. Tanggal, jam, koordinat, dan alamat dicatat aplikasi. Anda hanya bisa menyembunyikan alamat atau koordinat demi privasi."
+     ],
+     [
+      "Bisakah menambahkan tanggal ke foto lama?",
+      "Bisa. Ketuk Beri cap pada foto yang ada, lalu pilih foto. Jam dan koordinat diambil dari file foto jika ada, dan foto selalu diberi keterangan bahwa waktu dan tempatnya belum terverifikasi."
+     ],
+     [
+      "Bagaimana jika muncul \"Lokasi belum diketahui\"?",
+      "Nyalakan lokasi, beri izin, pindah ke tempat terbuka, lalu ketuk ikon lokasi."
+     ]
+    ]
+   }
+  },
+  "anh-hien-truong": {
+   "vi": {
+    "tim": [
+     "App chụp ảnh hiện trường có thời gian, địa điểm",
+     "Chụp ảnh hiện trường in sẵn tên việc, thời gian, địa điểm, người thực hiện và ghi chú. Vivuzo Stamp cho Android, miễn phí."
+    ],
+    "cach": "Cách chụp ảnh hiện trường đủ thông tin",
+    "buoc": [
+     "Ở màn hình chụp, chọn mẫu Công việc.",
+     "Bấm Sửa dấu, nhập Tên công việc, Người thực hiện và Ghi chú.",
+     "Nhập Vị trí cụ thể nếu cần, ví dụ tầng 3 hoặc trước nhà số 12.",
+     "Đợi địa chỉ hiện lên rồi bấm nút chụp."
+    ],
+    "hoi": [
+     [
+      "Có phải nhập lại thông tin cho từng ảnh không?",
+      "Không. Nội dung được giữ cho tấm sau. Khi sang việc khác, bạn nhớ sửa lại tên công việc."
+     ],
+     [
+      "Có thêm logo đơn vị được không?",
+      "Được. Bấm Sửa dấu, vào Kiểu chữ và màu rồi thêm logo. Logo cũng được in ở đầu báo cáo PDF."
+     ],
+     [
+      "Làm sao gửi nhiều ảnh cùng lúc cho người quản lý?",
+      "Bấm Báo cáo PDF ở trang chủ để gom ảnh thành một tệp, có chú thích cho từng ảnh."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Aplikasi foto lapangan dengan waktu dan lokasi",
+     "Foto lapangan langsung memuat nama pekerjaan, waktu, lokasi, petugas, dan catatan. Vivuzo Stamp untuk Android, gratis."
+    ],
+    "cach": "Cara mengambil foto lapangan yang lengkap",
+    "buoc": [
+     "Di layar kamera, pilih gaya Pekerjaan.",
+     "Ketuk Cap, isi Nama pekerjaan, Nama petugas, dan Catatan.",
+     "Isi Titik lokasi jika perlu, misalnya lantai 3.",
+     "Tunggu alamat muncul, lalu ketuk tombol rana."
+    ],
+    "hoi": [
+     [
+      "Apakah data harus diisi ulang untuk setiap foto?",
+      "Tidak. Isinya disimpan untuk foto berikutnya. Ubah nama pekerjaan saat berpindah tugas."
+     ],
+     [
+      "Bisakah menambahkan logo perusahaan?",
+      "Bisa. Ketuk Cap, buka Font dan warna, lalu tambah logo. Logo juga dicetak di awal laporan PDF."
+     ],
+     [
+      "Bagaimana mengirim banyak foto sekaligus ke atasan?",
+      "Ketuk Laporan PDF di beranda untuk menggabungkan foto menjadi satu file, lengkap dengan keterangan tiap foto."
+     ]
+    ]
+   }
+  },
+  "truoc-va-sau": {
+   "vi": {
+    "tim": [
+     "Cách chụp ảnh trước và sau khi sửa chữa, bảo trì",
+     "Chụp ảnh Trước, Đang làm, Sau có sẵn ngày giờ, địa điểm bằng Vivuzo Stamp, rồi gom thành báo cáo PDF ngay trên điện thoại."
+    ],
+    "cach": "Cách chụp ảnh trước và sau",
+    "buoc": [
+     "Ở màn hình chụp, chọn mẫu Trước / Sau.",
+     "Chạm nút trạng thái ở góc trên bên trái để chọn Trước, rồi chụp.",
+     "Đổi sang Đang làm và Sau ở từng giai đoạn. Đứng cùng một chỗ để dễ so sánh.",
+     "Bấm Báo cáo PDF, chạm ảnh theo thứ tự Trước, Đang làm, Sau rồi Tạo PDF."
+    ],
+    "hoi": [
+     [
+      "Làm sao để ảnh trước và sau cùng góc chụp?",
+      "Bật Lưới canh khung và lấy một vật cố định trong khung làm mốc."
+     ],
+     [
+      "Lỡ chụp nhầm trạng thái thì sao?",
+      "Trạng thái đã in trên ảnh. Bạn nên xem lại nút ở góc trên bên trái trước khi bấm chụp, nhầm thì chụp lại."
+     ],
+     [
+      "Nên xếp mấy ảnh trên một trang báo cáo?",
+      "Chọn 2 ảnh mỗi trang để ảnh trước và sau nằm trên cùng một trang."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara foto sebelum dan sesudah perbaikan",
+     "Ambil foto Sebelum, Berlangsung, dan Sesudah dengan tanggal, jam, serta lokasi memakai Vivuzo Stamp, lalu jadikan laporan PDF."
+    ],
+    "cach": "Cara mengambil foto sebelum dan sesudah",
+    "buoc": [
+     "Di layar kamera, pilih gaya Sebelum / Sesudah.",
+     "Ketuk tombol status di kiri atas, pilih Sebelum, lalu potret.",
+     "Ganti ke Berlangsung dan Sesudah pada tiap tahap. Berdirilah di tempat yang sama agar mudah dibandingkan.",
+     "Ketuk Laporan PDF, pilih foto secara berurutan, lalu Buat PDF."
+    ],
+    "hoi": [
+     [
+      "Bagaimana agar sudut foto sama?",
+      "Nyalakan garis bantu di kamera dan pakai satu benda tetap sebagai patokan."
+     ],
+     [
+      "Bagaimana jika statusnya salah?",
+      "Status sudah tercetak di foto. Periksa tombol di kiri atas sebelum memotret, dan ulangi foto jika keliru."
+     ],
+     [
+      "Berapa foto per halaman yang cocok?",
+      "Pilih 2 foto per halaman agar foto sebelum dan sesudah berada di halaman yang sama."
+     ]
+    ]
+   }
+  },
+  "bao-cao-pdf": {
+   "vi": {
+    "tim": [
+     "Cách làm báo cáo ảnh PDF trên điện thoại",
+     "Gom ảnh hiện trường thành báo cáo PDF khổ A4 trên điện thoại Android: 1, 2, 4 hoặc 6 ảnh mỗi trang, có chú thích từng ảnh."
+    ],
+    "cach": "Cách ghép ảnh thành báo cáo PDF",
+    "buoc": [
+     "Mở Vivuzo Stamp, bấm Báo cáo PDF ở trang chủ.",
+     "Nhập tên báo cáo, người lập và nhận xét.",
+     "Chọn 1, 2, 4 hoặc 6 ảnh mỗi trang, rồi chạm ảnh theo thứ tự muốn xếp.",
+     "Sửa chú thích từng ảnh, bấm Tạo PDF.",
+     "Xem lại rồi Lưu PDF, Chia sẻ hoặc In."
+    ],
+    "hoi": [
+     [
+      "Có xếp ảnh theo thời gian được không?",
+      "Được. Bấm Chọn tất cả, ảnh sẽ xếp từ cũ đến mới."
+     ],
+     [
+      "Có cho video vào báo cáo được không?",
+      "Được, nhưng video chỉ hiện bằng một hình đại diện."
+     ],
+     [
+      "Tệp PDF nặng quá thì làm gì?",
+      "Dùng Nén PDF trong nhóm Xử lý PDF. Chữ trong tệp nén sẽ thành ảnh."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara membuat laporan foto PDF di HP Android",
+     "Gabungkan foto lapangan menjadi laporan PDF ukuran A4 di HP Android: 1, 2, 4, atau 6 foto per halaman, dengan keterangan tiap foto."
+    ],
+    "cach": "Cara menggabungkan foto menjadi laporan PDF",
+    "buoc": [
+     "Buka Vivuzo Stamp, ketuk Laporan PDF di beranda.",
+     "Isi judul laporan, penyusun, dan catatan.",
+     "Pilih 1, 2, 4, atau 6 foto per halaman, lalu ketuk foto sesuai urutan.",
+     "Ubah keterangan tiap foto, lalu ketuk Buat PDF.",
+     "Periksa hasilnya, lalu simpan, bagikan, atau cetak."
+    ],
+    "hoi": [
+     [
+      "Bisakah foto diurutkan menurut waktu?",
+      "Bisa. Ketuk Pilih semua, foto akan diurutkan dari yang lama ke yang baru."
+     ],
+     [
+      "Bisakah video dimasukkan ke laporan?",
+      "Bisa, tetapi video hanya tampil sebagai satu gambar."
+     ],
+     [
+      "Bagaimana jika file PDF terlalu besar?",
+      "Pakai Kompres PDF di beranda. Teks di file hasil kompres akan menjadi gambar."
+     ]
+    ]
+   }
+  },
+  "cham-cong-bang-anh": {
+   "vi": {
+    "tim": [
+     "Chấm công bằng ảnh có giờ và địa điểm trên Android",
+     "Chụp ảnh Vào ca, Ra ca có tên, giờ và địa điểm bằng Vivuzo Stamp. Phù hợp với đội làm việc ngoài văn phòng, không cần tài khoản."
+    ],
+    "cach": "Cách chấm công bằng ảnh",
+    "buoc": [
+     "Ở màn hình chụp, chọn mẫu Chấm công.",
+     "Bấm Sửa dấu, nhập tên người thực hiện.",
+     "Chạm nút trạng thái ở góc trên bên trái để chọn Vào ca hoặc Ra ca.",
+     "Đợi địa chỉ hiện lên rồi chụp. Gửi ảnh cho người quản lý."
+    ],
+    "hoi": [
+     [
+      "Nhân viên có chỉnh được giờ trên ảnh không?",
+      "Không. Giờ lấy từ máy chủ giờ hoặc vệ tinh. Khi chưa đối chiếu được, ảnh ghi rõ \"Giờ máy, chưa đối chiếu\"."
+     ],
+     [
+      "Dùng ứng dụng giả vị trí thì sao?",
+      "Khi phát hiện vị trí giả lập, ảnh ghi \"Vị trí giả lập, không ghi nhận\"."
+     ],
+     [
+      "Ứng dụng có tự tổng hợp bảng công không?",
+      "Chưa. Vivuzo Stamp chỉ ghi giờ, địa điểm và tên lên ảnh. Bảng công vẫn do người quản lý lập."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Absensi foto dengan jam dan lokasi di Android",
+     "Foto Masuk dan Pulang dengan nama, jam, dan lokasi memakai Vivuzo Stamp. Cocok untuk tim lapangan, tanpa akun."
+    ],
+    "cach": "Cara absensi dengan foto",
+    "buoc": [
+     "Di layar kamera, pilih gaya Absensi.",
+     "Ketuk Cap, isi nama petugas.",
+     "Ketuk tombol status di kiri atas untuk memilih Masuk atau Pulang.",
+     "Tunggu alamat muncul, lalu potret. Kirim foto ke atasan."
+    ],
+    "hoi": [
+     [
+      "Apakah karyawan bisa mengubah jam di foto?",
+      "Tidak. Jam berasal dari server waktu atau satelit. Jika belum bisa dicek, foto menampilkan \"Jam ponsel, belum dicek\"."
+     ],
+     [
+      "Bagaimana dengan aplikasi lokasi palsu?",
+      "Saat lokasi palsu terdeteksi, foto menampilkan \"Lokasi palsu, tidak dicatat\"."
+     ],
+     [
+      "Apakah aplikasi membuat rekap absensi otomatis?",
+      "Belum. Vivuzo Stamp hanya mencatat jam, lokasi, dan nama di foto. Rekap tetap dibuat oleh atasan."
+     ]
+    ]
+   }
+  },
+  "gui-anh-goc": {
+   "vi": {
+    "tim": [
+     "Cách gửi ảnh gốc dạng tệp, không bị nén",
+     "Gửi ảnh dạng tệp qua Zalo, Messenger để giữ ảnh gốc và mã xác thực. Hướng dẫn gửi và kiểm chứng ảnh bằng Vivuzo Stamp."
+    ],
+    "cach": "Cách gửi ảnh gốc và kiểm chứng",
+    "buoc": [
+     "Trong ứng dụng nhắn tin, chọn gửi Tệp thay vì gửi Ảnh.",
+     "Chọn ảnh trong thư mục Pictures, mục VivuzoStamp.",
+     "Người nhận tải tệp về, mở Vivuzo Stamp, bấm Kiểm chứng.",
+     "Bấm Chọn tệp để kiểm tra và xem kết quả."
+    ],
+    "hoi": [
+     [
+      "Vì sao gửi dạng ảnh lại mất mã xác thực?",
+      "Ứng dụng nhắn tin nén ảnh để gửi nhanh hơn. Tệp sau khi nén không còn là tệp gốc nên mất mã."
+     ],
+     [
+      "Kết quả \"Không có mã\" có phải là ảnh giả không?",
+      "Chưa chắc. Ảnh có thể đến từ nguồn khác hoặc mất mã khi gửi. Hãy xin lại tệp gốc."
+     ],
+     [
+      "Mã xác thực có thay được chứng cứ pháp lý không?",
+      "Không. Mã giúp biết tệp có bị sửa từ lúc lưu hay không, và không phát hiện được ảnh chụp lại từ màn hình."
+     ]
+    ]
+   },
+   "id": {
+    "tim": [
+     "Cara kirim foto asli sebagai file tanpa kompres",
+     "Kirim foto sebagai file lewat aplikasi chat agar foto asli dan kode autentikasi tetap ada. Panduan kirim dan cek foto Vivuzo Stamp."
+    ],
+    "cach": "Cara mengirim dan memeriksa foto asli",
+    "buoc": [
+     "Di aplikasi chat, pilih kirim File atau Dokumen, bukan Foto.",
+     "Pilih foto di folder Pictures, bagian VivuzoStamp.",
+     "Penerima mengunduh file, membuka Vivuzo Stamp, lalu membuka Verifikasi.",
+     "Ketuk Pilih file untuk diperiksa dan lihat hasilnya."
+    ],
+    "hoi": [
+     [
+      "Mengapa kode hilang jika dikirim sebagai foto?",
+      "Aplikasi chat mengompres foto agar cepat terkirim. File hasil kompres bukan lagi file asli, sehingga kodenya hilang."
+     ],
+     [
+      "Apakah foto tanpa kode berarti palsu?",
+      "Belum tentu. Foto bisa berasal dari sumber lain atau kodenya hilang saat dikirim. Mintalah file aslinya."
+     ],
+     [
+      "Apakah kode ini pengganti bukti hukum?",
+      "Bukan. Kode membantu mengetahui apakah file diubah setelah disimpan, dan tidak bisa mendeteksi foto ulang dari layar."
+     ]
+    ]
+   }
+  }
+ }
+}
