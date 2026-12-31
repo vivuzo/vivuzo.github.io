@@ -141,6 +141,20 @@
  ],
  "stamp": [
   {
+   "ngay": "2026-12-31T04:07:36Z",
+   "tep": [
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.109/VivuzoStamp-1.0.109.aab",
+     "ten": "VivuzoStamp-1.0.109.aab"
+    },
+    {
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.109/VivuzoStamp-1.0.109.apk",
+     "ten": "VivuzoStamp-1.0.109.apk"
+    }
+   ],
+   "the": "v1.0.109"
+  },
+  {
    "ngay": "2026-12-31T00:32:17Z",
    "tep": [
     {
